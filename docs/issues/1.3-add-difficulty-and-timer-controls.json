@@ -1,0 +1,18 @@
+{
+  "rank": "1.3",
+  "title": "Add difficulty and timer controls",
+  "context": "Minesweeper needs configurable difficulty and a local timer.",
+  "limits": {
+    "max_commits": 5,
+    "max_file_changes": 4
+  },
+  "spec": {
+    "summary": "Add beginner/intermediate/expert presets and timer controls.",
+    "expected_outcome": "A player can start any preset and see elapsed time.",
+    "acceptance_criteria": [
+      "Presets change board dimensions and mine counts",
+      "timer has no persistence layer"
+    ]
+  },
+  "attempts": []
+}

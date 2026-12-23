@@ -1,0 +1,19 @@
+{
+  "rank": "1.4",
+  "title": "Add a playable static UI",
+  "context": "The scaffold has no usable Minesweeper UI.",
+  "limits": {
+    "max_commits": 5,
+    "max_file_changes": 4
+  },
+  "spec": {
+    "summary": "Build a static play-and-forget Minesweeper UI.",
+    "expected_outcome": "A player can complete a board with mouse and keyboard.",
+    "acceptance_criteria": [
+      "Grid, flags, mine count, and timer are visible",
+      "win/loss/restart states work",
+      "no runtime network call is added"
+    ]
+  },
+  "attempts": []
+}

@@ -1,0 +1,18 @@
+{
+  "rank": "1.2",
+  "title": "Add reveal, flood fill, and flags",
+  "context": "The core interaction is revealing cells and flagging mines.",
+  "limits": {
+    "max_commits": 5,
+    "max_file_changes": 4
+  },
+  "spec": {
+    "summary": "Implement reveal, zero-neighbor flood fill, and flag toggling.",
+    "expected_outcome": "Players can reveal, flood-fill empty regions, and place flags.",
+    "acceptance_criteria": [
+      "Flood reveal and win/loss detection are tested",
+      "flags do not reveal cells"
+    ]
+  },
+  "attempts": []
+}

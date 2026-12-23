@@ -1,0 +1,19 @@
+{
+  "rank": "1.1",
+  "title": "Build a first-click-safe generator",
+  "context": "Minesweeper needs a deterministic board generator that never loses on the first click.",
+  "limits": {
+    "max_commits": 5,
+    "max_file_changes": 4
+  },
+  "spec": {
+    "summary": "Implement board generation with safe first click.",
+    "expected_outcome": "Every generated board has the requested mines and a safe first click.",
+    "acceptance_criteria": [
+      "Mine count and board dimensions are validated",
+      "first click is safe",
+      "generator tests are deterministic"
+    ]
+  },
+  "attempts": []
+}
